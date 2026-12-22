@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f5f9;
+    display: flex;
+    color: #1e293b;
+}
+
+.sidebar {
+    width: 240px;
+    min-height: 100vh;
+    background: #172554;
+    color: white;
+    padding: 25px 15px;
+}
+
+.sidebar h2 {
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.menu-title {
+    color: #94a3b8;
+    font-size: 12px;
+    margin: 15px 10px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 13px;
+    margin: 7px 0;
+    border-radius: 7px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: #2563eb;
+}
+
+.main {
+    flex: 1;
+    padding: 30px;
+    min-width: 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 15px;
+}
+
+header p {
+    color: #64748b;
+    margin-top: 8px;
+}
+
+.admin {
+    background: #dbeafe;
+    padding: 12px 20px;
+    border-radius: 20px;
+    color: #1d4ed8;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.card h3 {
+    font-size: 15px;
+    color: #64748b;
+}
+
+.card h2 {
+    margin-top: 15px;
+    font-size: 30px;
+    color: #2563eb;
+}
+
+.welcome,
+.activity {
+    background: white;
+    padding: 30px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+.welcome p {
+    margin: 15px 0;
+    color: #64748b;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.activity p {
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #64748b;
+}
+
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        display: block;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .main {
+        padding: 15px;
+    }
+}
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+table {
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+}
+
+th {
+    background: #172554;
+    color: white;
+}
+
+td, th {
+    text-align: left;
+    padding: 12px;
+}
+
+.delete-btn {
+    background: #dc2626;
+    padding: 8px 12px;
+}
